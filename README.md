@@ -102,7 +102,6 @@ A property and rent management application designed to manage rooms, tenants, re
 ## 💻 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krushna2656&layout=compact&theme=tokyonight)
-
 ---
 
 ## 🤝 Connect With Me
